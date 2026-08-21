@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/aircraft_monitor.dir/src/main.cpp.o CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o CMakeFiles/aircraft_monitor.dir/src/temperature_sensor.cpp.o -o aircraft_monitor

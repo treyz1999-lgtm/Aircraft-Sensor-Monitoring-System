@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build",
+  "command": "/usr/bin/c++  -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include -g -std=gnu++20 -arch arm64 -o CMakeFiles/aircraft_monitor.dir/src/main.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/main.cpp",
+  "file": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/main.cpp",
+  "output": "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build",
+  "command": "/usr/bin/c++  -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include -g -std=gnu++20 -arch arm64 -o CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor.cpp",
+  "file": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor.cpp",
+  "output": "CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o"
+},
+{
+  "directory": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build",
+  "command": "/usr/bin/c++  -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include -g -std=gnu++20 -arch arm64 -o CMakeFiles/aircraft_monitor.dir/src/temperature_sensor.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/temperature_sensor.cpp",
+  "file": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/temperature_sensor.cpp",
+  "output": "CMakeFiles/aircraft_monitor.dir/src/temperature_sensor.cpp.o"
+}
+]

@@ -8,11 +8,11 @@ public:
     Sensor(
         const std::string& name,
         const std::string& unit,
-        double initialReading = 0.0
+        double initialReading
     );
 
-    std::string getName() const;
-    std::string getUnit() const;
+    const std::string& getName() const;
+    const std::string& getUnit() const;
     double getReading() const;
 
     std::optional<double> getMinWarningThreshold() const;
@@ -21,8 +21,8 @@ public:
     std::optional<double> getMinCriticalThreshold() const;
     std::optional<double> getMaxCriticalThreshold() const;
 
-    std::optional<double> getMinFailure() const;
-    std::optional<double> getMaxFailure() const;
+    std::optional<double> getMinFailureThreshold() const;
+    std::optional<double> getMaxFailureThreshold() const;
 
     void updateReading( double delta);
 
@@ -38,7 +38,7 @@ protected:
     std::optional<double> minCriticalThreshold;
     std::optional<double> maxCriticalThreshold;
 
-    std::optional<double> getMinFailure() const;
-    std::optional<double> getMaxFailure() const;
-    
+    std::optional<double> minFailureThreshold;
+    std::optional<double> maxFailureThreshold;
+
 };

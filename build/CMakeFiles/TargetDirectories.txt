@@ -1,0 +1,3 @@
+/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build/CMakeFiles/aircraft_monitor.dir
+/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build/CMakeFiles/edit_cache.dir
+/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build/CMakeFiles/rebuild_cache.dir
