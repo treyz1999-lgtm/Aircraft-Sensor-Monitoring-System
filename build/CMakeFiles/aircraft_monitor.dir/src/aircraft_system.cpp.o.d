@@ -1,7 +1,7 @@
 CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.o: \
   /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/aircraft_system.cpp \
   /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/aircraft_system.h \
-  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/altitude_sensor.h \
+  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/temperature_sensor.h \
   /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/sensor.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/optional \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
@@ -980,10 +980,10 @@ CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/seed_seq.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/student_t_distribution.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/weibull_distribution.h \
-  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/pressure_sensor.h \
-  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/fuel_sensor.h \
-  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/temperature_sensor.h \
   /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/voltage_sensor.h \
+  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/pressure_sensor.h \
+  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/altitude_sensor.h \
+  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/fuel_sensor.h \
   /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/sensor_monitor.h \
   /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/event_log.h \
   /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/sensor_event.h \
@@ -1074,6 +1074,8 @@ CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__charconv/from_chars_result.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__charconv/from_chars_integral.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__charconv/to_chars.h \
+  /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include/display.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/iostream \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/thread \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/this_thread.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__thread/thread.h \
