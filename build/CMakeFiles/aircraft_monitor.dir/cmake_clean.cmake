@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.o"
+  "CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o"
   "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o"

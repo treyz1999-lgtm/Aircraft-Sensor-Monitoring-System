@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/aircraft_system.cpp" "CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/altitude_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp" "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/fuel_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o.d"

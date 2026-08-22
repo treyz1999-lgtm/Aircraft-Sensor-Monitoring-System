@@ -6,5 +6,7 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include
 
-CXX_FLAGS = -Wall -Wextra -Wpedantic -g -std=gnu++20
+CXX_FLAGSarm64 = -Wall -Wextra -Wpedantic -g -std=gnu++20 -arch arm64
+
+CXX_FLAGS = -Wall -Wextra -Wpedantic -g -std=gnu++20 -arch arm64
 

@@ -129,6 +129,30 @@ aircraft_monitor/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/build
 .PHONY : aircraft_monitor/fast
 
+src/aircraft_system.o: src/aircraft_system.cpp.o
+.PHONY : src/aircraft_system.o
+
+# target to build an object file
+src/aircraft_system.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.o
+.PHONY : src/aircraft_system.cpp.o
+
+src/aircraft_system.i: src/aircraft_system.cpp.i
+.PHONY : src/aircraft_system.i
+
+# target to preprocess a source file
+src/aircraft_system.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.i
+.PHONY : src/aircraft_system.cpp.i
+
+src/aircraft_system.s: src/aircraft_system.cpp.s
+.PHONY : src/aircraft_system.s
+
+# target to generate assembly for a file
+src/aircraft_system.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/aircraft_system.cpp.s
+.PHONY : src/aircraft_system.cpp.s
+
 src/altitude_sensor.o: src/altitude_sensor.cpp.o
 .PHONY : src/altitude_sensor.o
 
@@ -354,6 +378,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... aircraft_monitor"
+	@echo "... src/aircraft_system.o"
+	@echo "... src/aircraft_system.i"
+	@echo "... src/aircraft_system.s"
 	@echo "... src/altitude_sensor.o"
 	@echo "... src/altitude_sensor.i"
 	@echo "... src/altitude_sensor.s"
