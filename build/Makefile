@@ -177,6 +177,30 @@ src/altitude_sensor.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.s
 .PHONY : src/altitude_sensor.cpp.s
 
+src/display.o: src/display.cpp.o
+.PHONY : src/display.o
+
+# target to build an object file
+src/display.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/display.cpp.o
+.PHONY : src/display.cpp.o
+
+src/display.i: src/display.cpp.i
+.PHONY : src/display.i
+
+# target to preprocess a source file
+src/display.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/display.cpp.i
+.PHONY : src/display.cpp.i
+
+src/display.s: src/display.cpp.s
+.PHONY : src/display.s
+
+# target to generate assembly for a file
+src/display.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/display.cpp.s
+.PHONY : src/display.cpp.s
+
 src/event_log.o: src/event_log.cpp.o
 .PHONY : src/event_log.o
 
@@ -384,6 +408,9 @@ help:
 	@echo "... src/altitude_sensor.o"
 	@echo "... src/altitude_sensor.i"
 	@echo "... src/altitude_sensor.s"
+	@echo "... src/display.o"
+	@echo "... src/display.i"
+	@echo "... src/display.s"
 	@echo "... src/event_log.o"
 	@echo "... src/event_log.i"
 	@echo "... src/event_log.s"

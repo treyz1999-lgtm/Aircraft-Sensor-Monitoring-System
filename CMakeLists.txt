@@ -16,6 +16,7 @@ add_executable(aircraft_monitor
     src/sensor_monitor.cpp
     src/event_log.cpp
     src/aircraft_system.cpp
+    src/display.cpp
 )
 
 target_include_directories(aircraft_monitor PRIVATE include)
