@@ -170,6 +170,34 @@ CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/fuel_sensor.cpp -o CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.s
 
+CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o: CMakeFiles/aircraft_monitor.dir/flags.make
+CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o: /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor_monitor.cpp
+CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o: CMakeFiles/aircraft_monitor.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o -MF CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o.d -o CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor_monitor.cpp
+
+CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor_monitor.cpp > CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.i
+
+CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor_monitor.cpp -o CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.s
+
+CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o: CMakeFiles/aircraft_monitor.dir/flags.make
+CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o: /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp
+CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o: CMakeFiles/aircraft_monitor.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o -MF CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o.d -o CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp
+
+CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp > CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.i
+
+CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp -o CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.s
+
 # Object files for target aircraft_monitor
 aircraft_monitor_OBJECTS = \
 "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o" \
@@ -178,7 +206,9 @@ aircraft_monitor_OBJECTS = \
 "CMakeFiles/aircraft_monitor.dir/src/voltage_sensor.cpp.o" \
 "CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o" \
 "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o" \
-"CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o"
+"CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o" \
+"CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o" \
+"CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o"
 
 # External object files for target aircraft_monitor
 aircraft_monitor_EXTERNAL_OBJECTS =
@@ -190,9 +220,11 @@ aircraft_monitor: CMakeFiles/aircraft_monitor.dir/src/voltage_sensor.cpp.o
 aircraft_monitor: CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o
 aircraft_monitor: CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o
 aircraft_monitor: CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o
+aircraft_monitor: CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o
+aircraft_monitor: CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o
 aircraft_monitor: CMakeFiles/aircraft_monitor.dir/build.make
 aircraft_monitor: CMakeFiles/aircraft_monitor.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable aircraft_monitor"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable aircraft_monitor"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/aircraft_monitor.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

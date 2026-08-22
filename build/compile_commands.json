@@ -40,5 +40,17 @@
   "command": "/usr/bin/c++  -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include -Wall -Wextra -Wpedantic -g -std=gnu++20 -o CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/fuel_sensor.cpp",
   "file": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/fuel_sensor.cpp",
   "output": "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o"
+},
+{
+  "directory": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build",
+  "command": "/usr/bin/c++  -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include -Wall -Wextra -Wpedantic -g -std=gnu++20 -o CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor_monitor.cpp",
+  "file": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor_monitor.cpp",
+  "output": "CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o"
+},
+{
+  "directory": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build",
+  "command": "/usr/bin/c++  -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include -Wall -Wextra -Wpedantic -g -std=gnu++20 -o CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp",
+  "file": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp",
+  "output": "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o"
 }
 ]

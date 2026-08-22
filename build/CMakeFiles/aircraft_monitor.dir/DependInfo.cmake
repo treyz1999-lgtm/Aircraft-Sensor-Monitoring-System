@@ -9,10 +9,12 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/altitude_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o.d"
+  "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp" "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/fuel_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/main.cpp" "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/pressure_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o.d"
+  "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor_monitor.cpp" "CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/temperature_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/temperature_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/temperature_sensor.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/voltage_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/voltage_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/voltage_sensor.cpp.o.d"
   )

@@ -153,6 +153,30 @@ src/altitude_sensor.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.s
 .PHONY : src/altitude_sensor.cpp.s
 
+src/event_log.o: src/event_log.cpp.o
+.PHONY : src/event_log.o
+
+# target to build an object file
+src/event_log.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o
+.PHONY : src/event_log.cpp.o
+
+src/event_log.i: src/event_log.cpp.i
+.PHONY : src/event_log.i
+
+# target to preprocess a source file
+src/event_log.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.i
+.PHONY : src/event_log.cpp.i
+
+src/event_log.s: src/event_log.cpp.s
+.PHONY : src/event_log.s
+
+# target to generate assembly for a file
+src/event_log.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.s
+.PHONY : src/event_log.cpp.s
+
 src/fuel_sensor.o: src/fuel_sensor.cpp.o
 .PHONY : src/fuel_sensor.o
 
@@ -249,6 +273,30 @@ src/sensor.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.s
 .PHONY : src/sensor.cpp.s
 
+src/sensor_monitor.o: src/sensor_monitor.cpp.o
+.PHONY : src/sensor_monitor.o
+
+# target to build an object file
+src/sensor_monitor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o
+.PHONY : src/sensor_monitor.cpp.o
+
+src/sensor_monitor.i: src/sensor_monitor.cpp.i
+.PHONY : src/sensor_monitor.i
+
+# target to preprocess a source file
+src/sensor_monitor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.i
+.PHONY : src/sensor_monitor.cpp.i
+
+src/sensor_monitor.s: src/sensor_monitor.cpp.s
+.PHONY : src/sensor_monitor.s
+
+# target to generate assembly for a file
+src/sensor_monitor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.s
+.PHONY : src/sensor_monitor.cpp.s
+
 src/temperature_sensor.o: src/temperature_sensor.cpp.o
 .PHONY : src/temperature_sensor.o
 
@@ -309,6 +357,9 @@ help:
 	@echo "... src/altitude_sensor.o"
 	@echo "... src/altitude_sensor.i"
 	@echo "... src/altitude_sensor.s"
+	@echo "... src/event_log.o"
+	@echo "... src/event_log.i"
+	@echo "... src/event_log.s"
 	@echo "... src/fuel_sensor.o"
 	@echo "... src/fuel_sensor.i"
 	@echo "... src/fuel_sensor.s"
@@ -321,6 +372,9 @@ help:
 	@echo "... src/sensor.o"
 	@echo "... src/sensor.i"
 	@echo "... src/sensor.s"
+	@echo "... src/sensor_monitor.o"
+	@echo "... src/sensor_monitor.i"
+	@echo "... src/sensor_monitor.s"
 	@echo "... src/temperature_sensor.o"
 	@echo "... src/temperature_sensor.i"
 	@echo "... src/temperature_sensor.s"

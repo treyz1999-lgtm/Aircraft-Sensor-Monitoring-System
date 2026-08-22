@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o"
   "CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o.d"
+  "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o"
+  "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o"
   "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o"
@@ -9,6 +11,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o"
   "CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o.d"
+  "CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o"
+  "CMakeFiles/aircraft_monitor.dir/src/sensor_monitor.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/temperature_sensor.cpp.o"
   "CMakeFiles/aircraft_monitor.dir/src/temperature_sensor.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/voltage_sensor.cpp.o"

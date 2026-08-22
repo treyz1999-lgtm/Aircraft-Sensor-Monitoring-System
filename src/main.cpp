@@ -4,6 +4,8 @@
 #include "pressure_sensor.h"
 #include "temperature_sensor.h"
 #include "voltage_sensor.h"
+#include "sensor_monitor.h"
+#include <string>
 
 int main(){
     TemperatureSensor tempSensor;
@@ -24,8 +26,31 @@ int main(){
     altitudeSensor.generateReading();
     fuelSensor.generateReading();
 
+
+
     std::cout << "Fuel Reading: " << fuelSensor.getReading()
               << " " << fuelSensor.getUnit() << '\n';
+
+    SensorMonitor monitor;
+    tempSensor.generateReading();
+
+    SensorState tempState = monitor.evaluateSensor(tempSensor);
+
+    std::cout<< "Sensor's name: "<<tempState.sensorName<< "\n";
+    std::cout<<"Sensor's reading: "<<tempState.reading<<" "<< tempState.unit<< "\n";
+
+    if (tempState.status == SensorStatus::OK){
+        std::cout<<"Status: OK \n";
+    }
+    else if (tempState.status == SensorStatus::WARNING){
+        std::cout<<"Status: WARNING \n";
+    }
+    else if (tempState.status == SensorStatus::CRITICAL){
+        std::cout<<"Status: CRITICAL \n";
+    }
+
+
+
 
     return 0;
 }
