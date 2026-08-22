@@ -129,6 +129,54 @@ aircraft_monitor/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/build
 .PHONY : aircraft_monitor/fast
 
+src/altitude_sensor.o: src/altitude_sensor.cpp.o
+.PHONY : src/altitude_sensor.o
+
+# target to build an object file
+src/altitude_sensor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.o
+.PHONY : src/altitude_sensor.cpp.o
+
+src/altitude_sensor.i: src/altitude_sensor.cpp.i
+.PHONY : src/altitude_sensor.i
+
+# target to preprocess a source file
+src/altitude_sensor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.i
+.PHONY : src/altitude_sensor.cpp.i
+
+src/altitude_sensor.s: src/altitude_sensor.cpp.s
+.PHONY : src/altitude_sensor.s
+
+# target to generate assembly for a file
+src/altitude_sensor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/altitude_sensor.cpp.s
+.PHONY : src/altitude_sensor.cpp.s
+
+src/fuel_sensor.o: src/fuel_sensor.cpp.o
+.PHONY : src/fuel_sensor.o
+
+# target to build an object file
+src/fuel_sensor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o
+.PHONY : src/fuel_sensor.cpp.o
+
+src/fuel_sensor.i: src/fuel_sensor.cpp.i
+.PHONY : src/fuel_sensor.i
+
+# target to preprocess a source file
+src/fuel_sensor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.i
+.PHONY : src/fuel_sensor.cpp.i
+
+src/fuel_sensor.s: src/fuel_sensor.cpp.s
+.PHONY : src/fuel_sensor.s
+
+# target to generate assembly for a file
+src/fuel_sensor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.s
+.PHONY : src/fuel_sensor.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -152,6 +200,30 @@ src/main.s: src/main.cpp.s
 src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
+
+src/pressure_sensor.o: src/pressure_sensor.cpp.o
+.PHONY : src/pressure_sensor.o
+
+# target to build an object file
+src/pressure_sensor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o
+.PHONY : src/pressure_sensor.cpp.o
+
+src/pressure_sensor.i: src/pressure_sensor.cpp.i
+.PHONY : src/pressure_sensor.i
+
+# target to preprocess a source file
+src/pressure_sensor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.i
+.PHONY : src/pressure_sensor.cpp.i
+
+src/pressure_sensor.s: src/pressure_sensor.cpp.s
+.PHONY : src/pressure_sensor.s
+
+# target to generate assembly for a file
+src/pressure_sensor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.s
+.PHONY : src/pressure_sensor.cpp.s
 
 src/sensor.o: src/sensor.cpp.o
 .PHONY : src/sensor.o
@@ -201,6 +273,30 @@ src/temperature_sensor.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/temperature_sensor.cpp.s
 .PHONY : src/temperature_sensor.cpp.s
 
+src/voltage_sensor.o: src/voltage_sensor.cpp.o
+.PHONY : src/voltage_sensor.o
+
+# target to build an object file
+src/voltage_sensor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/voltage_sensor.cpp.o
+.PHONY : src/voltage_sensor.cpp.o
+
+src/voltage_sensor.i: src/voltage_sensor.cpp.i
+.PHONY : src/voltage_sensor.i
+
+# target to preprocess a source file
+src/voltage_sensor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/voltage_sensor.cpp.i
+.PHONY : src/voltage_sensor.cpp.i
+
+src/voltage_sensor.s: src/voltage_sensor.cpp.s
+.PHONY : src/voltage_sensor.s
+
+# target to generate assembly for a file
+src/voltage_sensor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/voltage_sensor.cpp.s
+.PHONY : src/voltage_sensor.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -210,15 +306,27 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... aircraft_monitor"
+	@echo "... src/altitude_sensor.o"
+	@echo "... src/altitude_sensor.i"
+	@echo "... src/altitude_sensor.s"
+	@echo "... src/fuel_sensor.o"
+	@echo "... src/fuel_sensor.i"
+	@echo "... src/fuel_sensor.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/pressure_sensor.o"
+	@echo "... src/pressure_sensor.i"
+	@echo "... src/pressure_sensor.s"
 	@echo "... src/sensor.o"
 	@echo "... src/sensor.i"
 	@echo "... src/sensor.s"
 	@echo "... src/temperature_sensor.o"
 	@echo "... src/temperature_sensor.i"
 	@echo "... src/temperature_sensor.s"
+	@echo "... src/voltage_sensor.o"
+	@echo "... src/voltage_sensor.i"
+	@echo "... src/voltage_sensor.s"
 .PHONY : help
 
 

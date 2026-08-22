@@ -211,7 +211,7 @@
 				}
 			],
 			"type" : "STRING",
-			"value" : ""
+			"value" : "-Wall -Wextra -Wpedantic"
 		},
 		{
 			"name" : "CMAKE_CXX_FLAGS_DEBUG",

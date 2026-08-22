@@ -9,6 +9,10 @@ add_executable(aircraft_monitor
     src/main.cpp
     src/sensor.cpp
     src/temperature_sensor.cpp
+    src/voltage_sensor.cpp
+    src/pressure_sensor.cpp
+    src/altitude_sensor.cpp
+    src/fuel_sensor.cpp
 )
 
 target_include_directories(aircraft_monitor PRIVATE include)

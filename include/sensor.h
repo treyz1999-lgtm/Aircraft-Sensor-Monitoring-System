@@ -11,6 +11,9 @@ public:
         double initialReading
     );
 
+    virtual ~Sensor() = default;
+    virtual void generateReading() = 0;
+
     const std::string& getName() const;
     const std::string& getUnit() const;
     double getReading() const;
@@ -24,7 +27,7 @@ public:
     std::optional<double> getMinFailureThreshold() const;
     std::optional<double> getMaxFailureThreshold() const;
 
-    void updateReading( double delta);
+    void updateReading(double delta);
 
 
 protected:

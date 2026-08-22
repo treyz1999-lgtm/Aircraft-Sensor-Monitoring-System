@@ -26,7 +26,7 @@ double Sensor::getReading() const{
     return currentReading;
 }
 
-void Sensor::updateReading( double delta){
+void Sensor::updateReading(double delta){
     currentReading += delta;
 }
 
