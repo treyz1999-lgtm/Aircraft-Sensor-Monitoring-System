@@ -249,6 +249,30 @@ src/fuel_sensor.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.s
 .PHONY : src/fuel_sensor.cpp.s
 
+src/input_handler.o: src/input_handler.cpp.o
+.PHONY : src/input_handler.o
+
+# target to build an object file
+src/input_handler.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.o
+.PHONY : src/input_handler.cpp.o
+
+src/input_handler.i: src/input_handler.cpp.i
+.PHONY : src/input_handler.i
+
+# target to preprocess a source file
+src/input_handler.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.i
+.PHONY : src/input_handler.cpp.i
+
+src/input_handler.s: src/input_handler.cpp.s
+.PHONY : src/input_handler.s
+
+# target to generate assembly for a file
+src/input_handler.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aircraft_monitor.dir/build.make CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.s
+.PHONY : src/input_handler.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -417,6 +441,9 @@ help:
 	@echo "... src/fuel_sensor.o"
 	@echo "... src/fuel_sensor.i"
 	@echo "... src/fuel_sensor.s"
+	@echo "... src/input_handler.o"
+	@echo "... src/input_handler.i"
+	@echo "... src/input_handler.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

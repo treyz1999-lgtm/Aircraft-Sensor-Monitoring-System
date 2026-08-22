@@ -22,5 +22,6 @@ public:
     ) const;
 
 private:
+    void clearScreen() const;
     std::string statusToString(SensorStatus status) const;
 };

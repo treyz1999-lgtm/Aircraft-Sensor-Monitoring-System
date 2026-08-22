@@ -15,6 +15,8 @@ void AircraftSystem::run()
 
     display.renderDisplay(tempState, voltState, pressureState, altitudeState, fuelState);
 
+    bool quitRequested = false;
+
     bool anySensorFailed =
         tempState.status == SensorStatus::FAILED ||
         voltState.status == SensorStatus::FAILED ||
@@ -22,7 +24,7 @@ void AircraftSystem::run()
         altitudeState.status == SensorStatus::FAILED ||
         fuelState.status == SensorStatus::FAILED;
 
-    while (!anySensorFailed) {
+    while (!anySensorFailed && !quitRequested) {
         // Complete all updates first.
         tempSensor.generateReading();
         voltSensor.generateReading();
@@ -45,12 +47,19 @@ void AircraftSystem::run()
             pressureState.status == SensorStatus::FAILED ||
             altitudeState.status == SensorStatus::FAILED ||
             fuelState.status == SensorStatus::FAILED;
-
-        if (!anySensorFailed) {
+        
+        quitRequested = inputHandler.quitPressed();
+        
+        if (!anySensorFailed && !quitRequested) {
             std::this_thread::sleep_for(std::chrono::seconds(1));
         }
     }
 
-    std::cout << "\nSIMULATION TERMINATED\n";
+    if (anySensorFailed) {
+        std::cout << "\nSIMULATION TERMINATED: SENSOR FAILED\n";
+    } else {
+        std::cout << "\nSIMULATION TERMINATED BY USER\n";
+    }
+
     display.outputEventLog(monitor.getEventLog().getEvents());
 }

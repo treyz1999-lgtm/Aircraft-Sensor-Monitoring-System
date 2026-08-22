@@ -7,6 +7,7 @@
 #include "fuel_sensor.h"
 #include "sensor_monitor.h"
 #include "display.h"
+#include "input_handler.h"
 
 class AircraftSystem {
 public:
@@ -21,4 +22,5 @@ private:
 
     SensorMonitor monitor;
     Display display;
+    InputHandler inputHandler;
 };

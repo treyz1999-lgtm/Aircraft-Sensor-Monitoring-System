@@ -9,6 +9,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o"
   "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o.d"
+  "CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.o"
+  "CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o"
   "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o.d"
   "CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o"

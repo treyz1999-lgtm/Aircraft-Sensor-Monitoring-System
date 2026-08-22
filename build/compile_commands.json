@@ -64,5 +64,11 @@
   "command": "/usr/bin/c++  -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include -Wall -Wextra -Wpedantic -g -std=gnu++20 -o CMakeFiles/aircraft_monitor.dir/src/display.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/display.cpp",
   "file": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/display.cpp",
   "output": "CMakeFiles/aircraft_monitor.dir/src/display.cpp.o"
+},
+{
+  "directory": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/build",
+  "command": "/usr/bin/c++  -I/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/include -Wall -Wextra -Wpedantic -g -std=gnu++20 -o CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.o -c /Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/input_handler.cpp",
+  "file": "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/input_handler.cpp",
+  "output": "CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.o"
 }
 ]

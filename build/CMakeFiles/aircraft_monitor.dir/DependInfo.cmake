@@ -13,6 +13,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/display.cpp" "CMakeFiles/aircraft_monitor.dir/src/display.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/display.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/event_log.cpp" "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/event_log.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/fuel_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/fuel_sensor.cpp.o.d"
+  "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/input_handler.cpp" "CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/input_handler.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/main.cpp" "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/main.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/pressure_sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/pressure_sensor.cpp.o.d"
   "/Users/test1234/Documents/aircraft-monitoring/Aircraft-Sensor-Monitoring-System/src/sensor.cpp" "CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o" "gcc" "CMakeFiles/aircraft_monitor.dir/src/sensor.cpp.o.d"
