@@ -1,0 +1,799 @@
+﻿{
+    "schemaVersion":  1,
+    "utc":  "2026-12-02T18:42:45.3832596Z",
+    "environment":  {
+                        "commit":  "7d89f59314252614e1480f021814c4cd3980506e",
+                        "dirty":  true,
+                        "os":  "Microsoft Windows NT 10.0.26200.0",
+                        "processors":  28,
+                        "compilerPath":  "C:\\msys64\\mingw64\\bin\\g++.exe",
+                        "compilerVersion":  "g++.exe (Rev5, Built by MSYS2 project) 16.1.0\r\nCopyright (C) 2026 Free Software Foundation, Inc.\r\nThis is free software; see the source for copying conditions.  There is NO\r\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+                        "compilerFlags":  "-std=c++20 -O2 -Wall -Wextra -pedantic; no LTO",
+                        "sourceSha256":  {
+                                             "tools/measurements.cpp":  "8648A3842C5356EEF0A97361F798A4E3E66F5934FB0971D4BC50F408EAF6B58D",
+                                             "src/sensor.cpp":  "C935A58DA04091AF6451E1A1BD61BA2152DCCCB3BD006AD3E90F25A7D9AC720A",
+                                             "src/sensor_monitor.cpp":  "C3C0A0AADF96C40A05F9BC2E84B244C660A17DF4EF642C19AC1ABB50977DB100",
+                                             "src/event_log.cpp":  "BA25CD77B23AA7690D67C6F4324F8D9502C5882248F11A087577917C4124B1BC",
+                                             "src/temperature_sensor.cpp":  "69BA0DB8A962E833686692BDDCD84E5B1EA9FADD917BA1DAE1D057F2FCCF85C0",
+                                             "src/voltage_sensor.cpp":  "2F3BA795F2378E1182DA315379E05F435334BF5C653993737DAD3897FEBF3372",
+                                             "src/pressure_sensor.cpp":  "6A688F2737405899AD8FA03AD0764C99B4F7299306D72AC61E7989D5D4CB708E",
+                                             "src/altitude_sensor.cpp":  "86F5995321777EDDE8675B5ADD1EC371B87B2340FE1F51F3E117A7FB42CCDC8A",
+                                             "src/fuel_sensor.cpp":  "41BAA7DF75621DC0725CE2C4045B93FCBFFF6C30E8FF4C16188CE2DDCA35046B",
+                                             "include/aircraft_system.h":  "D497903FCD4A674747EACD897C4D924780F9ECADBD2585494BD202F2689CF307",
+                                             "include/altitude_sensor.h":  "2F434BE867D27933055294A2A90B0181C0A552DC12EE9B556F63F22BF83EA6F5",
+                                             "include/display.h":  "2C9FA5C0B8598F5DA5521ACB1C879222E91E9405FD352CBAF25B470E0ABFEA75",
+                                             "include/event_log.h":  "662F17EF67F5B019D2E10A003A5F8C1EC7F11C7837160478AB6E59DF150DB747",
+                                             "include/fuel_sensor.h":  "4A1478379D35BDC3E6D3C106510ED5B2E781EF7800E3792702DC1867B8931087",
+                                             "include/input_handler.h":  "1C21027D5D78F2A0613720A4AE5C4D73A2F1F1AF3DC9A078BC00659146D37FDD",
+                                             "include/pressure_sensor.h":  "63224DE886ACFFC39C501E7BB66B5161E0FAA3740198C862DD812307CEBBB949",
+                                             "include/sensor.h":  "8DAE334A50E39EDF974C786CA152026766176C1F748861E4CF8145E4AFCCDBB1",
+                                             "include/sensor_event.h":  "2F3F8BF73181998A87D11D8BBD737177757B73BA36901EFF9C1B64ED8A40F269",
+                                             "include/sensor_monitor.h":  "142C0D4652A14199FEA747B0F99AEC75B37225DBC17E303E1100AA49CB79B3AA",
+                                             "include/sensor_state.h":  "6485459710B3E09A9FB46FED0A7651D3F35175D6A84CE3EA06F3E9563811193A",
+                                             "include/sensor_status.h":  "E87864B79D6162FD73719EA148F417A88CB1C7C3CFE0F537B2B182BD1C011DCA",
+                                             "include/temperature_sensor.h":  "B48B07F0A3B7BEA265CEC0C1E8407D676C44C3DDB2565BCF9677E9550A609307",
+                                             "include/voltage_sensor.h":  "8AE6454EC0C99AAD91DC40F39D5ABC1FC1E21C1C79D553C80B2A6F1EDD35CFD3",
+                                             "tools/run-measurements.ps1":  "5BEC423E735EDDD388C539C72CD451A58284DCC827FB01242505BBBD5DAB8F4E"
+                                         }
+                    },
+    "measurements":  {
+                         "checks":  [
+                                        {
+                                            "name":  "Temperature Sensor boundary 60.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 60.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 60.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 110.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 110.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 110.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 40.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 40.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 40.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 125.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 125.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 125.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 20.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 20.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 20.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 140.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 140.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor boundary 140.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 24.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 24.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 24.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 30.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 30.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 30.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 22.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 22.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 22.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 32.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 32.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 32.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 20.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 20.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 20.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 34.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 34.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor boundary 34.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2600.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2600.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2600.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 3400.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 3400.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 3400.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2300.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2300.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2300.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 3700.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 3700.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 3700.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2000.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2000.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 2000.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 4000.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 4000.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor boundary 4000.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 25000.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 25000.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 25000.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 35000.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 35000.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 35000.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 45000.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 45000.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor boundary 45000.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 30.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 30.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 30.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 15.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 15.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 15.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 5.000000 offset -1",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 5.000000 offset 0",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor boundary 5.000000 offset 1",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "altitude has no lower limit",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "fuel has no upper limit",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "Temperature Sensor configured start OK",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "Voltage Sensor configured start OK",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "Hydraulic Pressure Sensor configured start OK",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "Altitude Sensor configured start OK",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "Fuel Level Sensor configured start OK",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "five initial sensor events",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "transition state 0",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "transition event count 0",
+                                            "passed":  true,
+                                            "expected":  "1",
+                                            "actual":  "1"
+                                        },
+                                        {
+                                            "name":  "event fields and timestamp 0",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "transition state 1",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "transition event count 1",
+                                            "passed":  true,
+                                            "expected":  "1",
+                                            "actual":  "1"
+                                        },
+                                        {
+                                            "name":  "transition state 2",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "transition event count 2",
+                                            "passed":  true,
+                                            "expected":  "1",
+                                            "actual":  "1"
+                                        },
+                                        {
+                                            "name":  "transition state 3",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "transition event count 3",
+                                            "passed":  true,
+                                            "expected":  "2",
+                                            "actual":  "2"
+                                        },
+                                        {
+                                            "name":  "event fields and timestamp 3",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "transition state 4",
+                                            "passed":  true,
+                                            "expected":  "WARNING",
+                                            "actual":  "WARNING"
+                                        },
+                                        {
+                                            "name":  "transition event count 4",
+                                            "passed":  true,
+                                            "expected":  "2",
+                                            "actual":  "2"
+                                        },
+                                        {
+                                            "name":  "transition state 5",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "transition event count 5",
+                                            "passed":  true,
+                                            "expected":  "3",
+                                            "actual":  "3"
+                                        },
+                                        {
+                                            "name":  "event fields and timestamp 5",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "transition state 6",
+                                            "passed":  true,
+                                            "expected":  "FAILED",
+                                            "actual":  "FAILED"
+                                        },
+                                        {
+                                            "name":  "transition event count 6",
+                                            "passed":  true,
+                                            "expected":  "4",
+                                            "actual":  "4"
+                                        },
+                                        {
+                                            "name":  "event fields and timestamp 6",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "transition state 7",
+                                            "passed":  true,
+                                            "expected":  "CRITICAL",
+                                            "actual":  "CRITICAL"
+                                        },
+                                        {
+                                            "name":  "transition event count 7",
+                                            "passed":  true,
+                                            "expected":  "5",
+                                            "actual":  "5"
+                                        },
+                                        {
+                                            "name":  "event fields and timestamp 7",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "transition state 8",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "transition event count 8",
+                                            "passed":  true,
+                                            "expected":  "6",
+                                            "actual":  "6"
+                                        },
+                                        {
+                                            "name":  "event fields and timestamp 8",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "transition state 9",
+                                            "passed":  true,
+                                            "expected":  "OK",
+                                            "actual":  "OK"
+                                        },
+                                        {
+                                            "name":  "transition event count 9",
+                                            "passed":  true,
+                                            "expected":  "6",
+                                            "actual":  "6"
+                                        },
+                                        {
+                                            "name":  "separate sensor initial event",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "benchmark unchanged event total",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        },
+                                        {
+                                            "name":  "benchmark transition event total",
+                                            "passed":  true,
+                                            "expected":  "",
+                                            "actual":  ""
+                                        }
+                                    ],
+                         "timingUnit":  "nanoseconds per evaluation, averaged within 10000-evaluation batch",
+                         "timings":  [
+                                         {
+                                             "workload":  "unchanged state, logging suppressed",
+                                             "batchSize":  10000,
+                                             "warmupBatches":  1,
+                                             "measuredBatches":  30,
+                                             "medianBatchAverageNs":  26.905,
+                                             "p95BatchAverageNs":  28.75,
+                                             "rawBatchAverageNs":  [
+                                                                       26.51,
+                                                                       26.78,
+                                                                       26.33,
+                                                                       31.27,
+                                                                       28.6,
+                                                                       27.7,
+                                                                       27.16,
+                                                                       27,
+                                                                       26.72,
+                                                                       26.63,
+                                                                       26.54,
+                                                                       26.45,
+                                                                       27.7,
+                                                                       27.37,
+                                                                       27.37,
+                                                                       27.68,
+                                                                       26.91,
+                                                                       26.97,
+                                                                       26.9,
+                                                                       27.55,
+                                                                       27.28,
+                                                                       28.75,
+                                                                       25.57,
+                                                                       24.87,
+                                                                       25.06,
+                                                                       24.87,
+                                                                       25.05,
+                                                                       25.05,
+                                                                       27.44,
+                                                                       24.51
+                                                                   ]
+                                         },
+                                         {
+                                             "workload":  "alternating failure/recovery with event allocation",
+                                             "batchSize":  10000,
+                                             "warmupBatches":  1,
+                                             "measuredBatches":  30,
+                                             "medianBatchAverageNs":  94.01,
+                                             "p95BatchAverageNs":  112.53,
+                                             "rawBatchAverageNs":  [
+                                                                       88.99,
+                                                                       90.82,
+                                                                       98.44,
+                                                                       95.65,
+                                                                       93.19,
+                                                                       88.94,
+                                                                       93.11,
+                                                                       89.04,
+                                                                       99.88,
+                                                                       111.8,
+                                                                       98.48,
+                                                                       88.29,
+                                                                       98,
+                                                                       98.75,
+                                                                       103.23,
+                                                                       87.84,
+                                                                       89.27,
+                                                                       91.54,
+                                                                       87.39,
+                                                                       91.71,
+                                                                       112.25,
+                                                                       88.16,
+                                                                       91.77,
+                                                                       121.38,
+                                                                       96.2,
+                                                                       88.76,
+                                                                       94.83,
+                                                                       112.53,
+                                                                       110.6,
+                                                                       96.65
+                                                                   ]
+                                         }
+                                     ],
+                         "boundaryCases":  72,
+                         "transitionSequenceReadings":  10,
+                         "transitionSequenceEvents":  6,
+                         "passed":  109,
+                         "failed":  0
+                     },
+    "terminalInputCompileProbe":  {
+                                      "scope":  "input_handler.cpp syntax only under this Windows compiler",
+                                      "exitCode":  1,
+                                      "diagnostics":  "g++.exe : In file included from src/input_handler.cpp:1:\r\nAt C:\\Users\\Torei\\Documents\\Codex\\Aircraft-Sensor-Monitoring-System\\tools\\run-measurements.ps1:25 char:18\r\n+ ...    $probe = \u0026 $compiler -std=c++20 -I include -fsyntax-only src/input ...\r\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (In file include..._handler.cpp:1::String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError\r\n \r\ninclude/input_handler.h:3:10: fatal error: termios.h: No such file or directory\r\n    3 | #include \u003ctermios.h\u003e\r\n      |          ^~~~~~~~~~~\r\ncompilation terminated."
+                                  },
+    "limitations":  [
+                        "Simulation parameters, not real aircraft data or aviation safety validation.",
+                        "Core sensor/monitor/event-log execution only; full app, UI, terminal restoration and full-cycle shutdown were not executed.",
+                        "Timing percentiles describe averages of 10000-evaluation batches, not individual evaluation latencies.",
+                        "Thirty measured batches per workload after one warmup; one controlled sensor per batch; not five-sensor UI throughput.",
+                        "Alternating workload includes reading updates, event allocation and timestamps; unchanged workload suppresses logs.",
+                        "Single local run, no before/after speedup, production capacity or real-time deadline guarantee.",
+                        "Recovery after FAILED is tested at monitor level; the full app stops at FAILED."
+                    ]
+}

@@ -25,3 +25,6 @@ aircraft_monitor
 # Runtime output
 sensor_log.txt
 *.log
+
+# Local measurement runs
+measurement-results/
